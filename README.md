@@ -39,7 +39,7 @@ Git
 Navegador Google Chrome
 ChromeDriver compatible con la versión instalada del navegador
 Clonar el Repositorio
-git clone https://github.com/usuario/repositorio.git
+git clone https://github.com/dflorezb/Reto2_Screenplay_DanyF.git
 Ingresar al directorio del proyecto:
 
 cd Reto_ScreenPlay
